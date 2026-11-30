@@ -22,8 +22,10 @@ import '../domain/membership.dart';
 class StripePaymentSheetGateway implements PaymentSheetGateway {
   const StripePaymentSheetGateway();
 
-  static const String publishableKey =
-      String.fromEnvironment('STRIPE_PUBLISHABLE_KEY');
+  static const String publishableKey = String.fromEnvironment(
+    'STRIPE_PUBLISHABLE_KEY',
+    defaultValue: 'pk_test_51UhcSoDSogEtb2UXgoQoELaERN820CSyCHNFlxYG9Ya54Nm4tGriIBPoqN6S1cftfCiZJmtCM24hffBxZZD2RbtM00PG6UTxgf',
+  );
 
   static const String merchantName = 'FruitLogix';
 
